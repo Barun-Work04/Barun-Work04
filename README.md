@@ -1,5 +1,5 @@
 <p align="center">
-<img src="PASTE_PIXEL_PANDA_IMAGE_URL_HERE" width="120"/>
+  <img src="https://raw.githubusercontent.com/Barun-Work04/Barun-Work04/595731fcfde6c0ea85f8086a3ae7d8f3b905af30/ME.svg" width="200" alt="ME" />
 </p>
 
 <h1 align="center">Barun Sahoo</h1>
@@ -15,7 +15,7 @@ AI / ML Developer
 
 <p align="center">
 🎯 Open To <br>
-AI/ML Projects · Engineering Internships · Open Source Collaboration
+AI/ML Projects · Engineering Internships 
 </p>
 
 ---
@@ -63,13 +63,11 @@ AI/ML Projects · Engineering Internships · Open Source Collaboration
 - Semantic Alignment Insurance Prediction Model
 
 ### Contributing
-- AI / ML experimentation repositories
-- LLM + RAG based systems
-- Machine learning deployment projects
+-  AISEHack Hackthon
 
-### Contributed To
-- Deep Learning projects
-- Machine learning experimentation repositories
+### Worked On 
+- Knowledge-Bank-Chatbot
+- Code-review-agent-langgraph
 - AI + Web hybrid systems
 
 ---
